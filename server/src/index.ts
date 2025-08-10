@@ -25,6 +25,16 @@ app.post('/api/generate-plan', (req, res) => {
   });
 });
 
+app.post('/api/implement-plan', (req, res) => {
+  const { testPlan } = req.body;
+  console.log('Received test plan for implementation:', testPlan);
+  res.json([
+    'Implementation step 1 completed',
+    'Implementation step 2 completed',
+    'Implementation step 3 completed',
+  ]);
+});
+
 app.listen(port, () => {
   console.log(`Server is running on http://localhost:${port}`);
 });
