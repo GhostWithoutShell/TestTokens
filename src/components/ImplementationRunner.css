@@ -1,0 +1,14 @@
+.implementation-runner {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+progress {
+  width: 100%;
+}
+
+.results {
+  margin-top: 20px;
+}
