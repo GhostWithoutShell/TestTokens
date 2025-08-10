@@ -11,7 +11,8 @@ app.get('/', (req, res) => {
   res.send('Hello from the backend!');
 });
 
-app.post('/api/generate-plan', (req, res) => {
+import { upload } from './upload';
+app.post('/api/generate-plan', upload.array('files'), (req, res) => {
   const { files, repoUrl } = req.body;
   console.log('Received data for test plan generation:', { files, repoUrl });
   res.json({
